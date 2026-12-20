@@ -1,11 +1,12 @@
-# Use the zoompilot opendbc fork. Changes to this file make submodule sync refresh
-# legacy URLs.
+# opendbc is siigna's fork (branch leaf-gw): zoompilot's opendbc plus Nissan Leaf
+# longitudinal through the leaf-gw gateway. Changes to this file make submodule sync
+# refresh legacy URLs.
 [submodule "panda"]
   path = panda
   url = https://github.com/zoompilot/panda.git
 [submodule "opendbc"]
   path = opendbc_repo
-  url = https://github.com/zoompilot/opendbc.git
+  url = https://github.com/siigna/opendbc.git
 [submodule "jetlink"]
   path = jetlink_repo
   url = https://github.com/zoompilot/jetlink.git
